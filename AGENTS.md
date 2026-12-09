@@ -4,7 +4,7 @@ web-app-kit is the shared React and Joy UI package for the Dynamic Solutions web
 
 ## Standards
 
-This repo follows the shared standards at https://github.com/Dynamic-Solutions-Canada/app-standards. Read the index for this stack, https://github.com/Dynamic-Solutions-Canada/app-standards/blob/main/stacks/kits.md, then the topic file for the area you are changing. If `external/standards/` exists, it is the same content pinned for offline use. Where this file differs from the standards, this file wins and says why. The rules that shape this kit most are KIT-7 (what moves in), KIT-8 (domain-neutral), KIT-10 (web code due to move), and REL-11 with KIT-6 (tags and pins).
+This repo follows the shared standards at https://github.com/Dynamic-Solutions-Canada/app-standards. Read the index for this stack, https://github.com/Dynamic-Solutions-Canada/app-standards/blob/main/stacks/kits.md, then the topic file for the area you are changing. Where this file differs from the standards, this file wins and says why. The rules that shape this kit most are KIT-7 (what moves in), KIT-8 (domain-neutral), KIT-10 (web code due to move), and REL-11 with KIT-6 (tags and pins).
 
 ## Architecture
 
