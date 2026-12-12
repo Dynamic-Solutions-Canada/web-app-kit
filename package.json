@@ -57,7 +57,7 @@
     }
   },
   "devDependencies": {
-    "@dynamic-solutions-canada/devkit": "github:Dynamic-Solutions-Canada/devkit#v0.32.0",
+    "@dynamic-solutions-canada/devkit": "github:Dynamic-Solutions-Canada/devkit#v0.35.0",
     "@emotion/react": "11.14.0",
     "@emotion/styled": "11.14.1",
     "@eslint/js": "10.0.1",
