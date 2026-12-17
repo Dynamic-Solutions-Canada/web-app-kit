@@ -19,6 +19,12 @@ updates:
     groups:
       npm:
         patterns: ["*"]
+      # The groups above cover only the weekly updates, so security updates need their own (HYG-8).
+      # Majors stay out of it, and get a pull request each.
+      npm-security:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
 
   # Workflows live only in the root .github/workflows.
   - package-ecosystem: github-actions
@@ -28,3 +34,7 @@ updates:
     groups:
       github-actions:
         patterns: ["*"]
+      github-actions-security:
+        applies-to: security-updates
+        patterns: ["*"]
+        update-types: ["minor", "patch"]
